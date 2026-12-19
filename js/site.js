@@ -68,6 +68,10 @@
       if (el.getAttribute('data-en-label') === null) el.setAttribute('data-en-label', el.getAttribute('aria-label') || '');
       el.setAttribute('aria-label', fr ? el.getAttribute('data-fr-label') : el.getAttribute('data-en-label'));
     });
+    document.querySelectorAll('[data-fr-src]').forEach(function (el) {
+      if (el.getAttribute('data-en-src') === null) el.setAttribute('data-en-src', el.getAttribute('src'));
+      el.setAttribute('src', fr ? el.getAttribute('data-fr-src') : el.getAttribute('data-en-src'));
+    });
     document.title = titles[fr ? 'fr' : 'en'];
     var seg = document.getElementById('lang');
     if (seg) press(seg, seg.querySelector('[data-lang="' + lang + '"]'));
