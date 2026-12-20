@@ -1,0 +1,38 @@
+# Mahdi Saiah
+
+> Product Designer and Product Owner in Paris. Founder of Connect, a social app live on the App Store, designed and launched solo.
+
+## Who is Mahdi Saiah?
+
+Mahdi Saiah is a Product Designer and Product Owner based in Paris, and the founder of Connect, a social app for iPhone available on the App Store in English and French. The work covers the whole life of a product: user research, flows, interface design, design system, roadmap, specs, testing and release.
+
+## What is Connect, the app Mahdi Saiah created?
+
+Connect, For Real is a free social app where every video teaches you something. You can read a summary, take a short quiz or ask the video a question, then share it with friends, join a debate or chat with end-to-end encryption. Lire l'étude de cas ou voir le site de Connect.">Mahdi Saiah designed and launched it alone, starting in September 2025: interviews, three personas, Figma prototypes tested with friends and early users, a full design system with dark mode, then a build made with generative AI tools from written specs. Apple approved it for the App Store. Read the case study or visit the Connect website.
+
+## What professional experience does Mahdi Saiah have?
+
+BNP Paribas Real Estate, Paris, April to September 2025: UX/UI Designer in the product team of WIRED, an immersive 3D tool for visualising real estate data. Daily work in Figma on components, screens and new features, from wireframe to prototype, with designers, product and developers. Atelier Daniela Zuniga, Paris, June to August 2024: 3D Designer. Rebuilt a human brain in 3D from MRI data in Blender, then made it explorable in real time with Unity and C#.
+
+## What are Mahdi Saiah's skills?
+
+Product: product ownership, roadmap, prioritisation, user stories, specs, QA, Agile. UX research: interviews, user testing, personas, user flows, benchmarking. UI design: Figma, design systems, design tokens, wireframes, prototyping, WCAG accessibility. AI: generative AI tools such as Claude to prototype, write specs and build a product. 3D and games: Blender, Unity, C#. Languages: French (native), English (C1), Spanish (B2).
+
+## What did Mahdi Saiah study?
+
+Coûts et trajectoires, étudie l'empreinte environnementale d'OpenAI.">Master 2 UX Design and Product Owner at Digital Campus Paris (2026-27). Before that, a Master 1 in Digital Creation and Interfaces (2025-26) and a bachelor's degree in Virtual Studies and Digital Media (2022-25), both at Université Gustave Eiffel. The Master 1 thesis, Coûts et trajectoires, looks at the environmental footprint of OpenAI.
+
+## Is Mahdi Saiah available for work?
+
+Prendre contact ou voir le profil sur LinkedIn.">Yes. Mahdi Saiah is looking for a 12-month apprenticeship in Paris as a Product Designer or Product Owner, four days a week at work and one day at school, available now. Get in touch or see the profile on LinkedIn.
+
+## Pages
+
+- [Mahdi Saiah, Product Designer & Product Owner in Paris](https://mahdisaiah.github.io/): Portfolio of Mahdi Saiah, Product Designer and Product Owner in Paris. Designed and launched Connect, a social app live on the App Store, from user research to Apple's approval. (French: https://mahdisaiah.github.io/fr/)
+- [Who is Mahdi Saiah? Product Designer & Product Owner, Paris](https://mahdisaiah.github.io/about.html): Mahdi Saiah is a Product Designer and Product Owner in Paris and the founder of Connect. Experience, skills, education, languages and availability. (French: https://mahdisaiah.github.io/fr/about.html)
+- [3D renders made in Blender by Mahdi Saiah](https://mahdisaiah.github.io/craft.html): Thirteen Blender renders by Mahdi Saiah: Parisian facades, a Haussmann building, interiors, sculpted portraits and night scenes. (French: https://mahdisaiah.github.io/fr/craft.html)
+- [Empreintes, a Unity game about CO2 by Mahdi Saiah](https://mahdisaiah.github.io/empreintes.html): Empreintes, a Unity game by Mahdi Saiah where the CO2 of every trip adds up on screen in real time. (French: https://mahdisaiah.github.io/fr/empreintes.html)
+- [Costs and trajectories: OpenAI's environmental footprint, thesis by Mahdi Saiah](https://mahdisaiah.github.io/memoire.html): Mahdi Saiah's Master 1 thesis on OpenAI's environmental footprint, with the Heritage VR game. (French: https://mahdisaiah.github.io/fr/memoire.html)
+- [Connect website](https://getconnectapp.github.io/)
+- [Connect on the App Store](https://apps.apple.com/fr/app/connect-for-real/id6782110379)
+- [LinkedIn](https://www.linkedin.com/in/mahdi-sa%C3%AFah-901a05303/)

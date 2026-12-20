@@ -185,8 +185,10 @@ section { scroll-margin-top: 90px; }
 
 /* ---------- case study ---------- */
 .case__top { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 56px; align-items: end; }
-.case__title { font-size: clamp(3rem, 7vw, 6.4rem); }
-.case__title small { display: block; font-family: var(--f-body); font-size: .9rem; font-weight: 500; letter-spacing: 0; margin-bottom: 18px; color: var(--muted); }
+.case__logo { display: flex; align-items: center; gap: clamp(14px, 2vw, 28px); margin: 26px 0 0; }
+.case__mark { flex: none; height: clamp(76px, 10.4vw, 148px); width: auto; }
+.case__wm { flex: 0 1 auto; min-width: 0; height: clamp(84px, 11.4vw, 162px); width: auto; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .case__meta { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-top: 1.2px solid var(--line); }
 .case__meta div { padding: 16px 0; border-bottom: 1.2px solid var(--line-soft); }
 .case__meta div:nth-child(odd) { padding-right: 16px; }
@@ -403,3 +405,15 @@ section { scroll-margin-top: 90px; }
 .work__media--paper { display: block; }
 .work__media--paper img { position: absolute; top: 7%; bottom: 7%; left: 0; right: 0; margin: auto; height: 86%; width: auto; }
 .langs span span { padding: 0; border: 0; border-radius: 0; color: var(--muted); font-size: inherit; }
+
+/* ---------- profile page ---------- */
+.prof { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, .65fr); gap: 56px; align-items: start; }
+.prof img { width: 100%; height: auto; border-radius: var(--r); display: block; }
+.prof h1 { font-size: clamp(2.8rem, 6.4vw, 5.4rem); }
+.prof__txt { display: flex; flex-direction: column; gap: 22px; }
+.qa { border-top: 1.2px solid var(--line); }
+.qa > div { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 12px 56px; padding: 28px 0; border-bottom: 1.2px solid var(--line-soft); }
+.qa h2 { font-family: var(--f-body); font-size: 1.12rem; font-weight: 600; letter-spacing: -.01em; line-height: 1.35; }
+.qa p { color: var(--ink-2); max-width: 62ch; }
+.qa p + p { margin-top: 12px; }
+@media (max-width: 900px) { .prof, .qa > div { grid-template-columns: minmax(0, 1fr); } .prof figure { max-width: 320px; } }

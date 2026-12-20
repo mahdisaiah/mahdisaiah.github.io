@@ -1,11 +1,12 @@
 /* Mahdi Saiah · portfolio
-   Language (English in the DOM, French in data-fr), nav, reveals, the sticky
+   Language switch (pages are built by tool/website/build_portfolio.py), nav, reveals, the sticky
    phone story, the live token card, in-view video, copy email, gallery
    lightbox and the thesis reader. No dependencies. */
 (function () {
   'use strict';
   var root = document.documentElement;
   root.classList.add('js');
+  var base = root.getAttribute('data-base') || '';
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
   var darkMq = window.matchMedia('(prefers-color-scheme: dark)');
@@ -27,7 +28,6 @@
 
   /* ---------- language ---------- */
   var KEY = 'ms_lang';
-  var titles = { en: root.getAttribute('data-title-en') || document.title, fr: root.getAttribute('data-title-fr') || document.title };
 
   /* ---------- theme: follows the phone until the visitor flips the switch ---------- */
   var THEME_KEY = 'ms_theme';
@@ -36,7 +36,7 @@
     var dark = isDark(), fr = root.getAttribute('lang') === 'fr';
     var btn = document.getElementById('theme');
     if (btn) {
-      btn.innerHTML = '<svg class="i"><use href="media/icons.svg#' + (dark ? 'sun' : 'moon') + '"/></svg>';
+      btn.innerHTML = '<svg class="i"><use href="' + base + 'media/icons.svg#' + (dark ? 'sun' : 'moon') + '"/></svg>';
       btn.setAttribute('aria-label', dark ? (fr ? 'Passer en mode clair' : 'Switch to light mode') : (fr ? 'Passer en mode sombre' : 'Switch to dark mode'));
       btn.setAttribute('aria-pressed', dark ? 'true' : 'false');
     }
@@ -48,45 +48,25 @@
   function badges() {
     var fr = root.getAttribute('lang') === 'fr';
     document.querySelectorAll('[data-badge]').forEach(function (img) {
-      img.src = 'media/connect/appstore-' + (isDark() ? 'white' : 'black') + '-' + (fr ? 'fr-fr' : 'en-us') + '.svg';
+      img.src = base + 'media/connect/appstore-' + (isDark() ? 'white' : 'black') + '-' + (fr ? 'fr-fr' : 'en-us') + '.svg';
       img.alt = fr ? "Télécharger dans l'App Store" : 'Download on the App Store';
     });
   }
 
-  function apply(lang) {
-    var fr = lang === 'fr';
-    root.setAttribute('lang', lang);
-    document.querySelectorAll('[data-fr]').forEach(function (el) {
-      if (el.getAttribute('data-en') === null) el.setAttribute('data-en', el.innerHTML);
-      el.innerHTML = fr ? el.getAttribute('data-fr') : el.getAttribute('data-en');
-    });
-    document.querySelectorAll('[data-fr-href]').forEach(function (el) {
-      if (el.getAttribute('data-en-href') === null) el.setAttribute('data-en-href', el.getAttribute('href'));
-      el.setAttribute('href', fr ? el.getAttribute('data-fr-href') : el.getAttribute('data-en-href'));
-    });
-    document.querySelectorAll('[data-fr-label]').forEach(function (el) {
-      if (el.getAttribute('data-en-label') === null) el.setAttribute('data-en-label', el.getAttribute('aria-label') || '');
-      el.setAttribute('aria-label', fr ? el.getAttribute('data-fr-label') : el.getAttribute('data-en-label'));
-    });
-    document.querySelectorAll('[data-fr-src]').forEach(function (el) {
-      if (el.getAttribute('data-en-src') === null) el.setAttribute('data-en-src', el.getAttribute('src'));
-      el.setAttribute('src', fr ? el.getAttribute('data-fr-src') : el.getAttribute('data-en-src'));
-    });
-    document.title = titles[fr ? 'fr' : 'en'];
-    var seg = document.getElementById('lang');
-    if (seg) press(seg, seg.querySelector('[data-lang="' + lang + '"]'));
-    paintTheme();
-    try { localStorage.setItem(KEY, lang); } catch (e) {}
-  }
-
-  var saved = null;
-  try { saved = localStorage.getItem(KEY); } catch (e) {}
-  var asked = (location.search.match(/[?&]lang=(en|fr)/) || [])[1];
-  var initial = asked || saved || ((navigator.language || '').toLowerCase().indexOf('fr') === 0 ? 'fr' : 'en');
-  apply(initial === 'fr' ? 'fr' : 'en');
+  // Each language is its own page, so search engines can read both. The switch
+  // goes to the same page in the other language.
+  var lang = root.getAttribute('lang') === 'fr' ? 'fr' : 'en';
+  paintTheme();
   document.querySelectorAll('#lang button').forEach(function (b) {
-    b.addEventListener('click', function () { apply(b.getAttribute('data-lang')); });
+    var to = b.getAttribute('data-lang');
+    b.setAttribute('aria-pressed', to === lang ? 'true' : 'false');
+    b.addEventListener('click', function () {
+      if (to === lang) return;
+      try { localStorage.setItem(KEY, to); } catch (e) {}
+      location.href = root.getAttribute('data-other') + location.hash;
+    });
   });
+  document.querySelectorAll('#lang').forEach(syncSeg);
   if (darkMq.addEventListener) darkMq.addEventListener('change', paintTheme);
   var themeBtn = document.getElementById('theme');
   if (themeBtn) themeBtn.addEventListener('click', function () {
@@ -200,9 +180,9 @@
     lb.className = 'lb';
     lb.setAttribute('role', 'dialog');
     lb.setAttribute('aria-modal', 'true');
-    lb.innerHTML = '<img alt=""><button class="lb__btn lb__x" type="button" aria-label="Close"><svg class="i"><use href="media/icons.svg#x"/></svg></button>' +
-      '<button class="lb__btn lb__prev" type="button" aria-label="Previous"><svg class="i"><use href="media/icons.svg#arrow-right"/></svg></button>' +
-      '<button class="lb__btn lb__next" type="button" aria-label="Next"><svg class="i"><use href="media/icons.svg#arrow-right"/></svg></button><span class="lb__n"></span>';
+    lb.innerHTML = '<img alt=""><button class="lb__btn lb__x" type="button" aria-label="Close"><svg class="i"><use href="' + base + 'media/icons.svg#x"/></svg></button>' +
+      '<button class="lb__btn lb__prev" type="button" aria-label="Previous"><svg class="i"><use href="' + base + 'media/icons.svg#arrow-right"/></svg></button>' +
+      '<button class="lb__btn lb__next" type="button" aria-label="Next"><svg class="i"><use href="' + base + 'media/icons.svg#arrow-right"/></svg></button><span class="lb__n"></span>';
     document.body.appendChild(lb);
     var img = lb.querySelector('img'), n = lb.querySelector('.lb__n'), at = 0, opener = null;
     var go = function (i) {
