@@ -70,6 +70,28 @@
     <image:image><image:loc>https://mahdisaiah.github.io/media/brand/saiah-logo.png</image:loc></image:image>
     <image:image><image:loc>https://mahdisaiah.github.io/media/brand/saiah-logo-with-name.png</image:loc></image:image>
   </url>
+  <url><loc>https://mahdisaiah.github.io/photos.html</loc><lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mahdisaiah.github.io/photos.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mahdisaiah.github.io/fr/photos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mahdisaiah.github.io/photos.html"/>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/mahdi-saiah-portrait-paris.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/mahdi-saiah-product-designer-paris.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/mahdi-saiah-headshot-white-shirt.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/mahdi-saiah-headshot-black-polo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/mahdi-saiah-black-and-white.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/mahdi-saiah-paris-black-and-white.jpg</image:loc></image:image>
+  </url>
+  <url><loc>https://mahdisaiah.github.io/fr/photos.html</loc><lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mahdisaiah.github.io/photos.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mahdisaiah.github.io/fr/photos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mahdisaiah.github.io/photos.html"/>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/mahdi-saiah-portrait-paris.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/mahdi-saiah-product-designer-paris.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/mahdi-saiah-headshot-white-shirt.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/mahdi-saiah-headshot-black-polo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/mahdi-saiah-black-and-white.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/mahdi-saiah-paris-black-and-white.jpg</image:loc></image:image>
+  </url>
   <url><loc>https://mahdisaiah.github.io/craft.html</loc><lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mahdisaiah.github.io/craft.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://mahdisaiah.github.io/fr/craft.html"/>
