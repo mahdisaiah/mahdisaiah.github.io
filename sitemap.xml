@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://mahdisaiah.github.io/</loc><lastmod>2026-12-22</lastmod>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url><loc>https://mahdisaiah.github.io/</loc><lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mahdisaiah.github.io/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://mahdisaiah.github.io/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mahdisaiah.github.io/"/>
@@ -12,11 +12,21 @@
     <image:image><image:loc>https://mahdisaiah.github.io/media/connect/connect-app-connectai-answer-en.webp</image:loc></image:image>
     <image:image><image:loc>https://mahdisaiah.github.io/media/connect/connect-app-debate-en.webp</image:loc></image:image>
     <image:image><image:loc>https://mahdisaiah.github.io/media/connect/connect-app-encrypted-chat-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/connect/connect-app-my-space-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/connect/connect-app-news-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/connect/connect-app-map-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/connect/connect-app-chat-themes-en.webp</image:loc></image:image>
     <image:image><image:loc>https://mahdisaiah.github.io/media/memoire/cover.jpg</image:loc></image:image>
     <image:image><image:loc>https://mahdisaiah.github.io/media/craft/blender-render-parisian-facade-dusk.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-christmas-en.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-new-years-eve-en.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-new-year-2027-en.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-healthy-social-network-fr.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-three-hours-ten-en.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/mahdi-saiah-portrait-paris.jpg</image:loc></image:image>
     <image:image><image:loc>https://mahdisaiah.github.io/media/mahdi-saiah-product-designer-paris.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://mahdisaiah.github.io/fr/</loc><lastmod>2026-12-22</lastmod>
+  <url><loc>https://mahdisaiah.github.io/fr/</loc><lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mahdisaiah.github.io/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://mahdisaiah.github.io/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mahdisaiah.github.io/"/>
@@ -28,27 +38,39 @@
     <image:image><image:loc>https://mahdisaiah.github.io/media/connect/connect-app-connectai-answer-fr.webp</image:loc></image:image>
     <image:image><image:loc>https://mahdisaiah.github.io/media/connect/connect-app-debate-fr.webp</image:loc></image:image>
     <image:image><image:loc>https://mahdisaiah.github.io/media/connect/connect-app-encrypted-chat-fr.webp</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/connect/connect-app-my-space-fr.webp</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/connect/connect-app-news-fr.webp</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/connect/connect-app-map-fr.webp</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/connect/connect-app-chat-themes-fr.webp</image:loc></image:image>
     <image:image><image:loc>https://mahdisaiah.github.io/media/memoire/cover.jpg</image:loc></image:image>
     <image:image><image:loc>https://mahdisaiah.github.io/media/craft/blender-render-parisian-facade-dusk.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-christmas-fr.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-new-years-eve-fr.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-new-year-2027-fr.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-healthy-social-network-fr.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-three-hours-ten-fr.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/mahdi-saiah-portrait-paris.jpg</image:loc></image:image>
     <image:image><image:loc>https://mahdisaiah.github.io/media/mahdi-saiah-product-designer-paris.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://mahdisaiah.github.io/about.html</loc><lastmod>2026-12-22</lastmod>
+  <url><loc>https://mahdisaiah.github.io/about.html</loc><lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mahdisaiah.github.io/about.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://mahdisaiah.github.io/fr/about.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mahdisaiah.github.io/about.html"/>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/mahdi-saiah-portrait-paris.jpg</image:loc></image:image>
     <image:image><image:loc>https://mahdisaiah.github.io/media/mahdi-saiah-product-designer-paris.jpg</image:loc></image:image>
     <image:image><image:loc>https://mahdisaiah.github.io/media/brand/saiah-logo.png</image:loc></image:image>
     <image:image><image:loc>https://mahdisaiah.github.io/media/brand/saiah-logo-with-name.png</image:loc></image:image>
   </url>
-  <url><loc>https://mahdisaiah.github.io/fr/about.html</loc><lastmod>2026-12-22</lastmod>
+  <url><loc>https://mahdisaiah.github.io/fr/about.html</loc><lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mahdisaiah.github.io/about.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://mahdisaiah.github.io/fr/about.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mahdisaiah.github.io/about.html"/>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/mahdi-saiah-portrait-paris.jpg</image:loc></image:image>
     <image:image><image:loc>https://mahdisaiah.github.io/media/mahdi-saiah-product-designer-paris.jpg</image:loc></image:image>
     <image:image><image:loc>https://mahdisaiah.github.io/media/brand/saiah-logo.png</image:loc></image:image>
     <image:image><image:loc>https://mahdisaiah.github.io/media/brand/saiah-logo-with-name.png</image:loc></image:image>
   </url>
-  <url><loc>https://mahdisaiah.github.io/craft.html</loc><lastmod>2026-12-22</lastmod>
+  <url><loc>https://mahdisaiah.github.io/craft.html</loc><lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mahdisaiah.github.io/craft.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://mahdisaiah.github.io/fr/craft.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mahdisaiah.github.io/craft.html"/>
@@ -66,7 +88,7 @@
     <image:image><image:loc>https://mahdisaiah.github.io/media/craft/blender-render-sculpted-face.jpg</image:loc></image:image>
     <image:image><image:loc>https://mahdisaiah.github.io/media/craft/blender-render-bedroom-string-lights.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://mahdisaiah.github.io/fr/craft.html</loc><lastmod>2026-12-22</lastmod>
+  <url><loc>https://mahdisaiah.github.io/fr/craft.html</loc><lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mahdisaiah.github.io/craft.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://mahdisaiah.github.io/fr/craft.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mahdisaiah.github.io/craft.html"/>
@@ -84,24 +106,144 @@
     <image:image><image:loc>https://mahdisaiah.github.io/media/craft/blender-render-sculpted-face.jpg</image:loc></image:image>
     <image:image><image:loc>https://mahdisaiah.github.io/media/craft/blender-render-bedroom-string-lights.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://mahdisaiah.github.io/empreintes.html</loc><lastmod>2026-12-22</lastmod>
+  <url><loc>https://mahdisaiah.github.io/empreintes.html</loc><lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mahdisaiah.github.io/empreintes.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://mahdisaiah.github.io/fr/empreintes.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mahdisaiah.github.io/empreintes.html"/>
   </url>
-  <url><loc>https://mahdisaiah.github.io/fr/empreintes.html</loc><lastmod>2026-12-22</lastmod>
+  <url><loc>https://mahdisaiah.github.io/fr/empreintes.html</loc><lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mahdisaiah.github.io/empreintes.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://mahdisaiah.github.io/fr/empreintes.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mahdisaiah.github.io/empreintes.html"/>
   </url>
-  <url><loc>https://mahdisaiah.github.io/memoire.html</loc><lastmod>2026-12-22</lastmod>
+  <url><loc>https://mahdisaiah.github.io/memoire.html</loc><lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mahdisaiah.github.io/memoire.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://mahdisaiah.github.io/fr/memoire.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mahdisaiah.github.io/memoire.html"/>
   </url>
-  <url><loc>https://mahdisaiah.github.io/fr/memoire.html</loc><lastmod>2026-12-22</lastmod>
+  <url><loc>https://mahdisaiah.github.io/fr/memoire.html</loc><lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mahdisaiah.github.io/memoire.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://mahdisaiah.github.io/fr/memoire.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mahdisaiah.github.io/memoire.html"/>
+  </url>
+  <url><loc>https://mahdisaiah.github.io/films.html</loc><lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mahdisaiah.github.io/films.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mahdisaiah.github.io/fr/films.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mahdisaiah.github.io/films.html"/>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-christmas-en.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-new-years-eve-en.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-new-year-2027-en.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-healthy-social-network-fr.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-three-hours-ten-en.jpg</image:loc></image:image>
+  </url>
+  <url><loc>https://mahdisaiah.github.io/fr/films.html</loc><lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mahdisaiah.github.io/films.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mahdisaiah.github.io/fr/films.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mahdisaiah.github.io/films.html"/>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-christmas-fr.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-new-years-eve-fr.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-new-year-2027-fr.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-healthy-social-network-fr.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-three-hours-ten-fr.jpg</image:loc></image:image>
+  </url>
+  <url><loc>https://mahdisaiah.github.io/film-christmas.html</loc><lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mahdisaiah.github.io/film-christmas.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mahdisaiah.github.io/fr/film-christmas.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mahdisaiah.github.io/film-christmas.html"/>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-new-years-eve-en.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-new-year-2027-en.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-healthy-social-network-fr.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-three-hours-ten-en.jpg</image:loc></image:image>
+    <video:video><video:thumbnail_loc>https://mahdisaiah.github.io/media/films/connect-christmas-en.jpg</video:thumbnail_loc><video:title>Connect at Christmas</video:title><video:description>A Santa hat bounces along the letters of Connect, then the word melts into the app&#x27;s logo in front of a tree of lights.</video:description><video:content_loc>https://mahdisaiah.github.io/media/films/connect-christmas-en.mp4</video:content_loc><video:duration>12</video:duration><video:publication_date>2026-12-25T21:39:10+01:00</video:publication_date><video:uploader info="https://mahdisaiah.github.io/">Mahdi Saiah</video:uploader></video:video>
+  </url>
+  <url><loc>https://mahdisaiah.github.io/fr/film-christmas.html</loc><lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mahdisaiah.github.io/film-christmas.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mahdisaiah.github.io/fr/film-christmas.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mahdisaiah.github.io/film-christmas.html"/>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-new-years-eve-fr.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-new-year-2027-fr.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-healthy-social-network-fr.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-three-hours-ten-fr.jpg</image:loc></image:image>
+    <video:video><video:thumbnail_loc>https://mahdisaiah.github.io/media/films/connect-christmas-fr.jpg</video:thumbnail_loc><video:title>Connect fête Noël</video:title><video:description>Un bonnet de Noël rebondit sur les lettres de Connect, puis le mot fond et devient le logo de l&#x27;app devant un sapin de lumières.</video:description><video:content_loc>https://mahdisaiah.github.io/media/films/connect-christmas-fr.mp4</video:content_loc><video:duration>12</video:duration><video:publication_date>2026-12-25T21:39:10+01:00</video:publication_date><video:uploader info="https://mahdisaiah.github.io/">Mahdi Saiah</video:uploader></video:video>
+  </url>
+  <url><loc>https://mahdisaiah.github.io/film-new-years-eve.html</loc><lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mahdisaiah.github.io/film-new-years-eve.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mahdisaiah.github.io/fr/film-new-years-eve.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mahdisaiah.github.io/film-new-years-eve.html"/>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-christmas-en.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-new-year-2027-en.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-healthy-social-network-fr.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-three-hours-ten-en.jpg</image:loc></image:image>
+    <video:video><video:thumbnail_loc>https://mahdisaiah.github.io/media/films/connect-new-years-eve-en.jpg</video:thumbnail_loc><video:title>Connect on New Year&#x27;s Eve</video:title><video:description>A sparkler writes the name letter by letter inside a clock of lights. At midnight, the clock goes up as a firework.</video:description><video:content_loc>https://mahdisaiah.github.io/media/films/connect-new-years-eve-en.mp4</video:content_loc><video:duration>12</video:duration><video:publication_date>2026-12-25T21:39:13+01:00</video:publication_date><video:uploader info="https://mahdisaiah.github.io/">Mahdi Saiah</video:uploader></video:video>
+  </url>
+  <url><loc>https://mahdisaiah.github.io/fr/film-new-years-eve.html</loc><lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mahdisaiah.github.io/film-new-years-eve.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mahdisaiah.github.io/fr/film-new-years-eve.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mahdisaiah.github.io/film-new-years-eve.html"/>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-christmas-fr.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-new-year-2027-fr.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-healthy-social-network-fr.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-three-hours-ten-fr.jpg</image:loc></image:image>
+    <video:video><video:thumbnail_loc>https://mahdisaiah.github.io/media/films/connect-new-years-eve-fr.jpg</video:thumbnail_loc><video:title>Connect le soir du 31</video:title><video:description>Un cierge magique écrit le nom lettre par lettre dans une horloge de lumières. À minuit, l&#x27;horloge part en feu d&#x27;artifice.</video:description><video:content_loc>https://mahdisaiah.github.io/media/films/connect-new-years-eve-fr.mp4</video:content_loc><video:duration>12</video:duration><video:publication_date>2026-12-25T21:39:13+01:00</video:publication_date><video:uploader info="https://mahdisaiah.github.io/">Mahdi Saiah</video:uploader></video:video>
+  </url>
+  <url><loc>https://mahdisaiah.github.io/film-new-year-2027.html</loc><lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mahdisaiah.github.io/film-new-year-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mahdisaiah.github.io/fr/film-new-year-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mahdisaiah.github.io/film-new-year-2027.html"/>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-christmas-en.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-new-years-eve-en.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-healthy-social-network-fr.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-three-hours-ten-en.jpg</image:loc></image:image>
+    <video:video><video:thumbnail_loc>https://mahdisaiah.github.io/media/films/connect-new-year-2027-en.jpg</video:thumbnail_loc><video:title>Connect jumps into 2027</video:title><video:description>The sun comes up, a party hat wakes the letters of Connect, and they jump and land as 2027.</video:description><video:content_loc>https://mahdisaiah.github.io/media/films/connect-new-year-2027-en.mp4</video:content_loc><video:duration>12</video:duration><video:publication_date>2026-12-25T21:39:36+01:00</video:publication_date><video:uploader info="https://mahdisaiah.github.io/">Mahdi Saiah</video:uploader></video:video>
+  </url>
+  <url><loc>https://mahdisaiah.github.io/fr/film-new-year-2027.html</loc><lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mahdisaiah.github.io/film-new-year-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mahdisaiah.github.io/fr/film-new-year-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mahdisaiah.github.io/film-new-year-2027.html"/>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-christmas-fr.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-new-years-eve-fr.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-healthy-social-network-fr.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-three-hours-ten-fr.jpg</image:loc></image:image>
+    <video:video><video:thumbnail_loc>https://mahdisaiah.github.io/media/films/connect-new-year-2027-fr.jpg</video:thumbnail_loc><video:title>Connect saute dans 2027</video:title><video:description>Le soleil se lève, un chapeau de fête réveille les lettres de Connect, elles sautent et retombent en 2027.</video:description><video:content_loc>https://mahdisaiah.github.io/media/films/connect-new-year-2027-fr.mp4</video:content_loc><video:duration>12</video:duration><video:publication_date>2026-12-25T21:39:36+01:00</video:publication_date><video:uploader info="https://mahdisaiah.github.io/">Mahdi Saiah</video:uploader></video:video>
+  </url>
+  <url><loc>https://mahdisaiah.github.io/film-healthy-social-network.html</loc><lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mahdisaiah.github.io/film-healthy-social-network.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mahdisaiah.github.io/fr/film-healthy-social-network.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mahdisaiah.github.io/film-healthy-social-network.html"/>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-christmas-en.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-new-years-eve-en.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-new-year-2027-en.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-three-hours-ten-en.jpg</image:loc></image:image>
+    <video:video><video:thumbnail_loc>https://mahdisaiah.github.io/media/films/connect-healthy-social-network-fr.jpg</video:thumbnail_loc><video:title>A healthy social network</video:title><video:description>A phone, a purple room and three short lines about what a social app could be. The film is in French.</video:description><video:content_loc>https://mahdisaiah.github.io/media/films/connect-healthy-social-network-fr.mp4</video:content_loc><video:duration>14</video:duration><video:publication_date>2026-12-25T21:39:52+01:00</video:publication_date><video:uploader info="https://mahdisaiah.github.io/">Mahdi Saiah</video:uploader></video:video>
+  </url>
+  <url><loc>https://mahdisaiah.github.io/fr/film-healthy-social-network.html</loc><lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mahdisaiah.github.io/film-healthy-social-network.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mahdisaiah.github.io/fr/film-healthy-social-network.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mahdisaiah.github.io/film-healthy-social-network.html"/>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-christmas-fr.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-new-years-eve-fr.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-new-year-2027-fr.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-three-hours-ten-fr.jpg</image:loc></image:image>
+    <video:video><video:thumbnail_loc>https://mahdisaiah.github.io/media/films/connect-healthy-social-network-fr.jpg</video:thumbnail_loc><video:title>Enfin un réseau social sain</video:title><video:description>Un téléphone, une chambre violette et trois phrases courtes sur ce qu&#x27;un réseau social pourrait être.</video:description><video:content_loc>https://mahdisaiah.github.io/media/films/connect-healthy-social-network-fr.mp4</video:content_loc><video:duration>14</video:duration><video:publication_date>2026-12-25T21:39:52+01:00</video:publication_date><video:uploader info="https://mahdisaiah.github.io/">Mahdi Saiah</video:uploader></video:video>
+  </url>
+  <url><loc>https://mahdisaiah.github.io/film-three-hours-ten.html</loc><lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mahdisaiah.github.io/film-three-hours-ten.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mahdisaiah.github.io/fr/film-three-hours-ten.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mahdisaiah.github.io/film-three-hours-ten.html"/>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-christmas-en.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-new-years-eve-en.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-new-year-2027-en.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-healthy-social-network-fr.jpg</image:loc></image:image>
+    <video:video><video:thumbnail_loc>https://mahdisaiah.github.io/media/films/connect-three-hours-ten-en.jpg</video:thumbnail_loc><video:title>3 h 10 on your phone</video:title><video:description>Three hours and ten minutes on a phone turn into the list of what was learned, on the app&#x27;s real Your mind screen.</video:description><video:content_loc>https://mahdisaiah.github.io/media/films/connect-three-hours-ten-en.mp4</video:content_loc><video:duration>15</video:duration><video:publication_date>2026-12-25T21:39:52+01:00</video:publication_date><video:uploader info="https://mahdisaiah.github.io/">Mahdi Saiah</video:uploader></video:video>
+  </url>
+  <url><loc>https://mahdisaiah.github.io/fr/film-three-hours-ten.html</loc><lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mahdisaiah.github.io/film-three-hours-ten.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mahdisaiah.github.io/fr/film-three-hours-ten.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mahdisaiah.github.io/film-three-hours-ten.html"/>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-christmas-fr.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-new-years-eve-fr.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-new-year-2027-fr.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mahdisaiah.github.io/media/films/connect-healthy-social-network-fr.jpg</image:loc></image:image>
+    <video:video><video:thumbnail_loc>https://mahdisaiah.github.io/media/films/connect-three-hours-ten-fr.jpg</video:thumbnail_loc><video:title>3 h 10 sur ton téléphone</video:title><video:description>Trois heures dix de téléphone deviennent la liste de ce qu&#x27;on a appris, sur le vrai écran de l&#x27;app.</video:description><video:content_loc>https://mahdisaiah.github.io/media/films/connect-three-hours-ten-fr.mp4</video:content_loc><video:duration>15</video:duration><video:publication_date>2026-12-25T21:39:52+01:00</video:publication_date><video:uploader info="https://mahdisaiah.github.io/">Mahdi Saiah</video:uploader></video:video>
   </url>
 </urlset>
