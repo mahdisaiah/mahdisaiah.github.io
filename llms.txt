@@ -1,0 +1,69 @@
+# Mahdi Saiah
+
+> Product Designer and Product Owner in Paris. Founder of Connect, a social app live on the App Store, designed and launched solo.
+
+## Who is Mahdi Saiah?
+
+Mahdi Saiah is a Product Designer and Product Owner in Paris, and the founder of Connect, a social app for iPhone. Connect is available on the App Store in English and French. The work covers the whole life of a product: user research, flows, interface design, design system, roadmap, specs, testing and release.
+
+## What is Connect, the app Mahdi Saiah created?
+
+Connect, For Real is a free social app where every video teaches you something. You can read a summary, take a short quiz or ask the video a question, then share it with friends, join a debate or chat with end-to-end encryption. Mahdi Saiah designed and launched it alone, starting in September 2025: interviews, three personas, Figma prototypes tested with friends and early users, a full design system with dark mode, then a build made with generative AI tools from written specs. Apple approved it for the App Store. Read the case study or visit the Connect website.
+
+## What professional experience does Mahdi Saiah have?
+
+BNP Paribas Real Estate, Paris, April to September 2025: UX/UI Designer in the product team of WIRED, an immersive 3D tool for visualising real estate data. Daily work in Figma on components, screens and new features, from wireframe to prototype, with designers, product and developers. Atelier Daniela Zuniga, Paris, June to August 2024: 3D Designer. Rebuilt a human brain in 3D from MRI data in Blender, then made it explorable in real time with Unity and C#.
+
+## What are Mahdi Saiah's skills?
+
+Product: product ownership, roadmap, prioritisation, user stories, specs, QA, Agile. UX research: interviews, user testing, personas, user flows, benchmarking. UI design: Figma, design systems, design tokens, wireframes, prototyping, WCAG accessibility. AI: generative AI tools such as Claude to prototype, write specs and build a product. 3D and games: Blender, Unity, C#. Languages: French (native), English (C1), Spanish (B2).
+
+## What did Mahdi Saiah study?
+
+Master 2 UX Design and Product Owner at Digital Campus Paris (2026-27). Before that, a Master 1 in Digital Creation and Interfaces (2025-26) and a bachelor's degree in Virtual Studies and Digital Media (2022-25), both at Université Gustave Eiffel. The Master 1 thesis, Coûts et trajectoires, looks at the environmental footprint of OpenAI.
+
+## Is Mahdi Saiah available for work?
+
+Yes. Mahdi Saiah is looking for a 12-month apprenticeship in Paris as a Product Designer or Product Owner, four days a week at work and one day at school, available now. Get in touch or see the profile on LinkedIn.
+
+## Pages
+
+- [Mahdi Saiah, Product Designer & Product Owner](https://mahdisaiah.github.io/): Portfolio of Mahdi Saiah, Product Designer and Product Owner in Paris. Founder of Connect, a social app live on the App Store. (French: https://mahdisaiah.github.io/fr/)
+- [Who is Mahdi Saiah? Product Designer in Paris](https://mahdisaiah.github.io/about.html): Mahdi Saiah is a Product Designer and Product Owner in Paris, and the founder of Connect. Experience, skills, education, availability. (French: https://mahdisaiah.github.io/fr/about.html)
+- [Photos of Mahdi Saiah, Product Designer in Paris](https://mahdisaiah.github.io/photos.html): Photos of Mahdi Saiah, Product Designer and Product Owner in Paris and founder of Connect: portraits, headshots, black and white. (French: https://mahdisaiah.github.io/fr/photos.html)
+- [3D renders made in Blender by Mahdi Saiah](https://mahdisaiah.github.io/craft.html): Thirteen Blender renders by Mahdi Saiah: Parisian facades, a Haussmann building, interiors, sculpted portraits and night scenes. (French: https://mahdisaiah.github.io/fr/craft.html)
+- [Empreintes, a Unity game by Mahdi Saiah](https://mahdisaiah.github.io/empreintes.html): Empreintes, a Unity game by Mahdi Saiah where the CO2 of every trip adds up on screen in real time. (French: https://mahdisaiah.github.io/fr/empreintes.html)
+- [Costs and trajectories, thesis by Mahdi Saiah](https://mahdisaiah.github.io/memoire.html): Mahdi Saiah's Master 1 thesis on OpenAI's environmental footprint, with the Heritage VR game. (French: https://mahdisaiah.github.io/fr/memoire.html)
+- [Films by Mahdi Saiah for the Connect app](https://mahdisaiah.github.io/films.html): Short films by Mahdi Saiah for Connect, the social app: 3D, motion design and real app screens. (French: https://mahdisaiah.github.io/fr/films.html)
+- [Connect at Christmas, film by Mahdi Saiah](https://mahdisaiah.github.io/film-christmas.html): A Santa hat bounces along the letters of Connect, then the word melts into the app's logo in front of a tree of lights. (French: https://mahdisaiah.github.io/fr/film-christmas.html)
+- [Connect on New Year's Eve, film by Mahdi Saiah](https://mahdisaiah.github.io/film-new-years-eve.html): A sparkler writes the name letter by letter inside a clock of lights. At midnight, the clock goes up as a firework. (French: https://mahdisaiah.github.io/fr/film-new-years-eve.html)
+- [Connect jumps into 2027, film by Mahdi Saiah](https://mahdisaiah.github.io/film-new-year-2027.html): The sun comes up, a party hat wakes the letters of Connect, and they jump and land as 2027. (French: https://mahdisaiah.github.io/fr/film-new-year-2027.html)
+- [A healthy social network, film by Mahdi Saiah](https://mahdisaiah.github.io/film-healthy-social-network.html): A phone, a purple room and three short lines about what a social app could be. The film is in French. (French: https://mahdisaiah.github.io/fr/film-healthy-social-network.html)
+- [3 h 10 on your phone, film by Mahdi Saiah](https://mahdisaiah.github.io/film-three-hours-ten.html): Three hours and ten minutes on a phone turn into the list of what was learned, on the app's real Your mind screen. (French: https://mahdisaiah.github.io/fr/film-three-hours-ten.html)
+- [You'll forget this video, film by Mahdi Saiah](https://mahdisaiah.github.io/film-you-will-forget-this-video.html): Three strange facts, one question at the end, and a head that leaks everything it learns. A 3D film about memory. (French: https://mahdisaiah.github.io/fr/film-you-will-forget-this-video.html)
+- [The end of endless scrolling, film by Mahdi Saiah](https://mahdisaiah.github.io/film-endless-scrolling.html): Pages used to have a bottom. One long fall through the moods of a feed, until something stops it. A 3D film. (French: https://mahdisaiah.github.io/fr/film-endless-scrolling.html)
+- [What apps do with your data, film by Mahdi Saiah](https://mahdisaiah.github.io/film-what-apps-do-with-your-data.html): What the big social apps do with personal data, told with numbers anyone can check. A 3D film. (French: https://mahdisaiah.github.io/fr/film-what-apps-do-with-your-data.html)
+- [Still skating alone?, film by Mahdi Saiah](https://mahdisaiah.github.io/film-skate-session.html): A skater seen from above, words painted on the concrete, and a camera that climbs into the Connect map. The film is in French. (French: https://mahdisaiah.github.io/fr/film-skate-session.html)
+- [A new social for a new year, film by Mahdi Saiah](https://mahdisaiah.github.io/film-connect-2027.html): Sick of toxic media? The big Connect film for 2027, from the first question to friends on the map. (French: https://mahdisaiah.github.io/fr/film-connect-2027.html)
+- [Don't blink, film by Mahdi Saiah](https://mahdisaiah.github.io/film-dont-blink.html): An eye made of thousands of pins stares back. You will blink anyway, and your brain picks the second. A 3D film. (French: https://mahdisaiah.github.io/fr/film-dont-blink.html)
+- [Don't think of a white bear, film by Mahdi Saiah](https://mahdisaiah.github.io/film-white-bear.html): Try not to think of a white bear for five seconds. A 3D film about the 1987 study that explains why it comes back. (French: https://mahdisaiah.github.io/fr/film-white-bear.html)
+- [There's no red here, film by Mahdi Saiah](https://mahdisaiah.github.io/film-no-red-here.html): A bowl of strawberries looks red. Zoom in and they are gray: your brain paints the rest. An illusion in 3D. (French: https://mahdisaiah.github.io/fr/film-no-red-here.html)
+- [Say the color, film by Mahdi Saiah](https://mahdisaiah.github.io/film-say-the-color.html): Say the color, not the word. Round one is easy, round two is where the brain gives up. The Stroop test in 3D. (French: https://mahdisaiah.github.io/fr/film-say-the-color.html)
+- [Always switch, film by Mahdi Saiah](https://mahdisaiah.github.io/film-always-switch.html): Three doors, one prize, and an answer thousands of readers refused to believe. The Monty Hall problem in 3D. (French: https://mahdisaiah.github.io/fr/film-always-switch.html)
+- [The ball that disappears, film by Mahdi Saiah](https://mahdisaiah.github.io/film-disappearing-ball.html): Close one eye, look at the cross, move closer: the ball is gone. A 3D film about the hole in everyone's vision. (French: https://mahdisaiah.github.io/fr/film-disappearing-ball.html)
+- [It never stops rising, film by Mahdi Saiah](https://mahdisaiah.github.io/film-never-stops-rising.html): A note that climbs forever and never gets higher. The Shepard tone, seen as an endless staircase. Sound on. (French: https://mahdisaiah.github.io/fr/film-never-stops-rising.html)
+- [Did you see it?, film by Mahdi Saiah](https://mahdisaiah.github.io/film-did-you-see-it.html): Count the bounces of a ball, then look at everything else. A 3D film about change blindness. (French: https://mahdisaiah.github.io/fr/film-did-you-see-it.html)
+- [Did your phone just buzz?, film by Mahdi Saiah](https://mahdisaiah.github.io/film-phantom-buzz.html): No, it was the video. Why almost 9 in 10 students in one study felt a buzz that never happened. A 3D film. (French: https://mahdisaiah.github.io/fr/film-phantom-buzz.html)
+- [Give me 20 seconds, film by Mahdi Saiah](https://mahdisaiah.github.io/film-give-me-20-seconds.html): Five facts against the clock: a cloud, a wombat, a banana, lightning and Cleopatra. A 3D film. (French: https://mahdisaiah.github.io/fr/film-give-me-20-seconds.html)
+- [10 likes, film by Mahdi Saiah](https://mahdisaiah.github.io/film-ten-likes.html): With 10 likes, a computer judges your personality better than a coworker. A face made of pins sharpens as it learns. (French: https://mahdisaiah.github.io/fr/film-ten-likes.html)
+- [2027 takes 26 hours, film by Mahdi Saiah](https://mahdisaiah.github.io/film-2027-takes-26-hours.html): The new year needs 26 hours to cross the planet. Dominoes fall from city to city until they write 2027. (French: https://mahdisaiah.github.io/fr/film-2027-takes-26-hours.html)
+- [Forget the 21 day rule, film by Mahdi Saiah](https://mahdisaiah.github.io/film-forget-the-21-day-rule.html): A new habit took 66 days on average, not 21. A steel ball draws the path in the sand. A 3D film. (French: https://mahdisaiah.github.io/fr/film-forget-the-21-day-rule.html)
+- [The button that does nothing, film by Mahdi Saiah](https://mahdisaiah.github.io/film-fake-button.html): In most American elevators, the close door button can't rush the doors. A 3D film about the illusion of control. (French: https://mahdisaiah.github.io/fr/film-fake-button.html)
+- [Shuffle a deck of cards, film by Mahdi Saiah](https://mahdisaiah.github.io/film-shuffle-a-deck.html): 52 cards have more possible orders than there are atoms on Earth. A 3D film about chance, and about your feed. (French: https://mahdisaiah.github.io/fr/film-shuffle-a-deck.html)
+- [Can't sleep?, film by Mahdi Saiah](https://mahdisaiah.github.io/film-cant-sleep.html): Why a to-do list before bed helps you fall asleep faster, then the same list said out loud to Connect. A 3D film. (French: https://mahdisaiah.github.io/fr/film-cant-sleep.html)
+- [Nothing to say?, film by Mahdi Saiah](https://mahdisaiah.github.io/film-nothing-to-say.html): Speech bubbles around a table, one that never knows the subject, and a radioactive banana. The Connect ad in 3D. (French: https://mahdisaiah.github.io/fr/film-nothing-to-say.html)
+- [Same ten minutes, film by Mahdi Saiah](https://mahdisaiah.github.io/film-same-ten-minutes.html): Ten minutes of scrolling, ten minutes on Connect. Two hourglasses, and only one leaves something behind. A 3D film. (French: https://mahdisaiah.github.io/fr/film-same-ten-minutes.html)
+- [The capsule machine, film by Mahdi Saiah](https://mahdisaiah.github.io/film-capsule-machine.html): A football, a joystick and 1,200+ creators fall out of a capsule machine. Choosing what is in your feed, in 3D. (French: https://mahdisaiah.github.io/fr/film-capsule-machine.html)
+- [Connect website](https://getconnectapp.github.io/)
+- [Connect on the App Store](https://apps.apple.com/fr/app/connect-for-real/id6782110379)
+- [LinkedIn](https://www.linkedin.com/in/mahdi-sa%C3%AFah-901a05303/)
